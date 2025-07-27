@@ -2,7 +2,7 @@ import numpy as np
 from operationclass import IntArray
 
 
-file_path = 'company.txt'
+FILE_PATH = 'company.txt'
 
 
 def productivity_of_company(order, data_frame):
@@ -74,7 +74,7 @@ def mean_products(data_frame):
 def file_handling():
     lines = []
 
-    with open(file_path,'r') as file:
+    with open(FILE_PATH,'r') as file:
         for line in file:
             values = line.strip().split(',')
             int_values = [int(val) for val in values]
